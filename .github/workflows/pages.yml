@@ -1,4 +1,4 @@
-name: Deploy MEDIA Ghana
+name: Deploy MEDIA ACTIVE GHANA
 on:
   push:
     branches: [main]
@@ -21,8 +21,12 @@ jobs:
       - name: Validate homepage
         run: |
           test -s index.html
-          grep -q "MEDIA Ghana" index.html
-          grep -q "Ghana TV channels" index.html
+          grep -q "MEDIA ACTIVE" index.html
+          grep -q "Ghana in focus" index.html
+          grep -q 'id="news"' index.html
+          grep -q 'id="watch"' index.html
+          grep -q 'id="listen"' index.html
+          echo "Premium homepage validation passed."
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
