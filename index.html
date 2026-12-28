@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b100e">
-<meta name="description" content="MEDIA ACTIVE GHANA by Prynceonline — Ghanaian news, television, radio, film and culture in one premium media destination.">
+<meta name="description" content="PRYNCE ONLINE is the central headquarters for the Prynce global ecosystem: media, food, commerce, education, technology and services.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MEDIA ACTIVE GHANA — Ghana in focus">
 <meta property="og:description" content="The pulse of Ghana. News, television, radio and culture in one place.">
-<title>MEDIA ACTIVE GHANA | Prynceonline</title>
+<title>PRYNCE ONLINE | Global Projects & Digital Ecosystem</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -30,18 +30,45 @@ footer{border-top:1px solid var(--line);padding:32px 0 40px;background:#080d0a}.
 @media(max-width:900px){.nav{gap:18px}.nav-links{gap:14px}.hero-grid{grid-template-columns:1fr}.hero-main{min-height:430px}.hero-rail{grid-template-columns:1fr 1fr;grid-template-rows:auto}.rail-card{min-height:205px}.channel-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.wrap{width:calc(100% - 30px)}.topline{font-size:8px}.nav{height:68px}.brand-mark{width:35px;height:35px}.brand-name{font-size:15px}.nav-links{display:none;position:absolute;left:0;right:0;top:68px;padding:18px 20px 22px;background:#0b100e;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:13px 4px;border-bottom:1px solid #28352e;font-size:13px}.menu-btn{display:grid}.live-tag{display:none}.hero{padding:18px 0 28px}.hero-main{min-height:425px;padding:25px 21px}.hero h1{font-size:clamp(43px,13vw,65px);letter-spacing:-.08em}.hero-copy{font-size:13px}.hero-rail{gap:9px}.rail-card{padding:16px;min-height:185px}.rail-card h2{font-size:21px}.rail-card p{font-size:10px}.rail-icon{width:36px;height:36px}.ticker-inner{min-height:48px;gap:14px}.ticker-items{font-size:10px;gap:15px}.section{padding:47px 0}.section-head{align-items:start;flex-direction:column;margin-bottom:18px}.section-head h2{font-size:30px}.section-head p{max-width:none}.news-layout{grid-template-columns:1fr}.news-feature{min-height:260px;padding:21px}.news-feature h3{font-size:24px}.news-sources{grid-template-columns:1fr}.media-grid{grid-template-columns:1fr}.media-card{min-height:195px}.channel-list{grid-template-columns:1fr}.studio-band{grid-template-columns:1fr}.footer-bottom{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* PRYNCE ecosystem directory */
+.project-directory{padding:76px 0;background:#0d1410;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.project-intro{max-width:760px;color:#bdc8be;font-size:14px;line-height:1.8;margin:18px 0 26px}
+.project-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:24px 0}
+.project-controls input{flex:1 1 220px;min-height:46px;padding:0 15px;background:#111916;border:1px solid var(--line);color:var(--paper);outline:none}
+.project-controls input:focus{border-color:var(--lime)}
+.project-filter{min-height:42px;padding:0 14px;border:1px solid var(--line);background:#111916;color:#d8e1d8;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+.project-filter[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:#10170d}
+.project-count{color:var(--lime);font-size:10px;font-weight:900;letter-spacing:1.4px;margin-left:auto}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.project-card{min-height:270px;padding:20px;border:1px solid var(--line);background:linear-gradient(155deg,#17231b,#101713);display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s,transform .2s}
+.project-card:hover{border-color:#809568;transform:translateY(-3px)}
+.project-card-top{display:flex;align-items:center;justify-content:space-between}
+.project-mark{width:44px;height:44px;display:grid;place-items:center;background:#c9f36a;color:#10170d;font:900 13px Manrope;letter-spacing:-.5px}
+.project-number{font:800 11px Manrope;color:#78877b}
+.project-category{display:block;color:var(--lime);font-size:9px;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin:18px 0 8px}
+.project-card h3{font:800 18px/1.15 Manrope;letter-spacing:-.5px;margin:0 0 10px;color:#f4f4ec}
+.project-card p{font-size:11px;line-height:1.7;color:#aebbb0;margin:0}
+.project-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:13px;margin-top:18px}
+.project-status,.project-no-link{font-size:9px;color:#aebbb0;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
+.project-card-foot a{font-size:9px;color:var(--lime);font-weight:900;letter-spacing:1px;white-space:nowrap}
+.project-empty{display:none;padding:30px;border:1px dashed var(--line);color:var(--muted);text-align:center}
+.project-disclaimer{margin-top:18px;color:#8f9d91;font-size:10px;line-height:1.7}
+@media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.project-directory{padding:52px 0}.project-grid{grid-template-columns:1fr}.project-card{min-height:235px}.project-count{width:100%;margin-left:0}}
+
 </style>
 </head>
 <body>
-<div class="topline"><div class="wrap"><span>Ghana first · Open to the world</span><span>News / Watch / Listen / Create</span></div></div>
+<div class="topline"><div class="wrap"><span>One vision · Many possibilities</span><span>Discover / Build / Connect / Grow</span></div></div>
 <header><div class="wrap nav">
-<a class="brand" href="#" aria-label="Media Active Ghana home"><span class="brand-mark">M</span><span class="brand-name">MEDIA <span>ACTIVE</span><small class="brand-sub">GHANA</small></span></a>
-<nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#news">NEWS</a><a href="#watch">TV & VIDEO</a><a href="#listen">RADIO</a><a href="#studio">STUDIO</a><a href="#about">ABOUT</a></nav>
+<a class="brand" href="#" aria-label="Prynce Online home"><span class="brand-mark">P</span><span class="brand-name">PRYNCE<span>ONLINE</span><small class="brand-sub">GLOBAL ECOSYSTEM</small></span></a>
+<nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#projects">PROJECTS</a><a href="#news">NEWS</a><a href="#watch">TV & VIDEO</a><a href="#listen">RADIO</a><a href="#studio">STUDIO</a><a href="#about">ABOUT</a></nav>
 <div class="nav-actions"><button class="search-btn" id="searchToggle" aria-label="Open search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><span class="live-tag"><i class="live-dot"></i> GHANA ON AIR</span><button class="menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
 </div><div class="search-panel" id="searchPanel"><div class="wrap"><input id="siteSearch" type="search" placeholder="Search news, TV, radio, cinema…" aria-label="Search this site"></div></div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
-<div class="hero-main"><div class="hero-kicker">The Ghanaian media experience</div><h1>The pulse of Ghana.<br><em>All in one place.</em></h1><p class="hero-copy">Your front door to the stories, screens, sounds and creative voices shaping Ghana. Discover trusted publishers, official broadcast destinations and the growing Prynce media network.</p><div class="hero-ctas"><a class="btn btn-primary" href="#news">Explore the newsroom <span class="btn-arrow">↗</span></a><a class="btn btn-ghost" href="#watch">Enter media hub <span class="btn-arrow">→</span></a></div></div>
+<div class="hero-main"><div class="hero-kicker">The Ghanaian media experience</div><h1>One vision.<br><em>Many possibilities.</em></h1><p class="hero-copy">Welcome to PRYNCE ONLINE — the digital headquarters of Prince Shocker Links Enterprise. Explore a growing global ecosystem of media, food, commerce, education, technology and services, brought together under one identity and built to connect people with ideas, products and opportunities.</p><div class="hero-ctas"><a class="btn btn-primary" href="#projects">Explore all projects <span class="btn-arrow">↗</span></a><a class="btn btn-ghost" href="#about">Discover Prynce <span class="btn-arrow">→</span></a></div></div>
 <div class="hero-rail"><a class="rail-card" data-mark="TV" href="#watch"><div class="rail-top"><span class="rail-index">01 / WATCH</span><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m10 9 5 3-5 3z"/></svg></span></div><div><h2>Ghana on screen.</h2><p>Explore television, sports, video and official channel destinations.</p><span class="text-link">Explore TV <b>↗</b></span></div></a>
 <a class="rail-card" data-mark="FM" href="#listen"><div class="rail-top"><span class="rail-index">02 / LISTEN</span><span class="rail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="12" width="4" height="7" rx="2"/><rect x="17" y="12" width="4" height="7" rx="2"/></svg></span></div><div><h2>Voices of Ghana.</h2><p>Find radio stations, audio programmes and the sounds of home.</p><span class="text-link">Explore radio <b>↗</b></span></div></a></div>
 </div></section>
@@ -74,6 +101,196 @@ footer{border-top:1px solid var(--line);padding:32px 0 40px;background:#080d0a}.
 <div class="studio-band"><div class="studio-panel"><div class="section-label">PRYNCE STUDIO</div><h3>Make stories worth sharing.</h3><p>Production, interviews, podcasts, original video and social publishing workflows for the next generation of Ghanaian media.</p><div class="studio-links"><a class="pill-link" href="https://github.com/prynceonline/Active-Media-Ghana" target="_blank" rel="noopener noreferrer">Project source ↗</a><a class="pill-link" href="https://github.com/prynceonline/Prynce-central-ecosystem-" target="_blank" rel="noopener noreferrer">Media ecosystem ↗</a></div></div>
 <div class="studio-panel"><div class="section-label">CINEMA & PARTNERSHIPS</div><h3>Film, culture and business.</h3><p>Discover cinema development, creator opportunities and advertising partnerships across the MEDIA Ghana network.</p><div class="studio-links"><a class="pill-link" href="https://github.com/prynceonline/Prynce-central-ecosystem-/tree/main/prynce-cinema" target="_blank" rel="noopener noreferrer">PRYNCE Cinema ↗</a><a class="pill-link" href="mailto:media@prynceonline.com?subject=MEDIA%20Ghana%20Partnership">Partner with us ↗</a></div></div></div>
 </div></section>
+
+<section class="project-directory" id="projects"><div class="wrap">
+  <div class="section-head"><div><div class="section-label">THE PRYNCE GLOBAL ECOSYSTEM</div><h2>One home. Every project.</h2></div><p>Explore the brands, platforms and initiatives being developed across the Prynce network.</p></div>
+  <p class="project-intro">PRYNCE ONLINE brings the complete project family into one clear destination. Every card introduces the project by its proper name and explains what it is designed to do. Open project resources where a verified repository or live destination is available.</p>
+  <div class="project-controls" role="group" aria-label="Filter projects">
+    <input id="projectSearch" type="search" placeholder="Search all projects…" aria-label="Search projects">
+    <button class="project-filter" data-filter="All" aria-pressed="true">All projects</button>
+    <button class="project-filter" data-filter="Media" aria-pressed="false">Media</button>
+    <button class="project-filter" data-filter="Food" aria-pressed="false">Food</button>
+    <button class="project-filter" data-filter="Commerce" aria-pressed="false">Commerce</button>
+    <button class="project-filter" data-filter="Education" aria-pressed="false">Education</button>
+    <button class="project-filter" data-filter="Technology" aria-pressed="false">Technology</button>
+    <button class="project-filter" data-filter="Services" aria-pressed="false">Services</button>
+    <button class="project-filter" data-filter="Community" aria-pressed="false">Community</button>
+    <span class="project-count" id="projectCount">34 PROJECTS</span>
+  </div>
+  <div class="project-grid" id="projectGrid">
+<article class="project-card" data-category="Media" data-search="prynce original tv media television and live-channel discovery for ghanaian and international broadcasters, with channel cards, player controls and verified playback.">
+  <div class="project-card-top"><span class="project-mark">TV</span><span class="project-number">01</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE ORIGINAL TV</h3><p>Television and live-channel discovery for Ghanaian and international broadcasters, with channel cards, player controls and verified playback.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/blob/main/PRYNCE-ORIGINAL-TV.md" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE ORIGINAL TV">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Media" data-search="prynce cinema media a movie and series destination for ghanaian, nigerian and international films, with film discovery and rights-aware playback.">
+  <div class="project-card-top"><span class="project-mark">CI</span><span class="project-number">02</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE CINEMA</h3><p>A movie and series destination for Ghanaian, Nigerian and international films, with film discovery and rights-aware playback.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/tree/main/prynce-cinema" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE CINEMA">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Media" data-search="prynce sport media a sports hub for fixtures, scores, competitions, league discovery and legitimate live sports coverage.">
+  <div class="project-card-top"><span class="project-mark">SP</span><span class="project-number">03</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE SPORT</h3><p>A sports hub for fixtures, scores, competitions, league discovery and legitimate live sports coverage.</p></div>
+  <div class="project-card-foot"><span class="project-status">Repository available</span><a href="https://github.com/prynceonline/Prynce-sport" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE SPORT">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Media" data-search="prynce news 24 media a digital newsroom for ghanaian and international reporting, editorial publishing, categories and breaking-news updates.">
+  <div class="project-card-top"><span class="project-mark">N24</span><span class="project-number">04</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE NEWS 24</h3><p>A digital newsroom for Ghanaian and international reporting, editorial publishing, categories and breaking-news updates.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/blob/main/PRYNCE-NEWS-24-ENGINEERING-ROADMAP.md" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE NEWS 24">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Media" data-search="prynce online media the central prynce headquarters: discover the ecosystem, meet the brand and connect to its media, products and services.">
+  <div class="project-card-top"><span class="project-mark">PO</span><span class="project-number">05</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE ONLINE</h3><p>The central Prynce headquarters: discover the ecosystem, meet the brand and connect to its media, products and services.</p></div>
+  <div class="project-card-foot"><span class="project-status">Published</span><a href="https://headless-bkznydlmefs-prynceonline-140c.wix-site-host.com/" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE ONLINE">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Media" data-search="prynce creative media creative production for brand identity, graphic design, advertising, photography, video and digital campaigns.">
+  <div class="project-card-top"><span class="project-mark">CR</span><span class="project-number">06</span></div>
+  <div class="project-card-body"><span class="project-category">Media</span><h3>PRYNCE CREATIVE</h3><p>Creative production for brand identity, graphic design, advertising, photography, video and digital campaigns.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Food" data-search="sm food food a ghana-focused food marketplace for real restaurants, menus, prices, locations, contact details and ordering pathways.">
+  <div class="project-card-top"><span class="project-mark">SM</span><span class="project-number">07</span></div>
+  <div class="project-card-body"><span class="project-category">Food</span><h3>SM FOOD</h3><p>A Ghana-focused food marketplace for real restaurants, menus, prices, locations, contact details and ordering pathways.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Food" data-search="food connect global food a food-business network connecting customers, restaurants, suppliers and food operators across markets.">
+  <div class="project-card-top"><span class="project-mark">FC</span><span class="project-number">08</span></div>
+  <div class="project-card-body"><span class="project-category">Food</span><h3>FOOD CONNECT GLOBAL</h3><p>A food-business network connecting customers, restaurants, suppliers and food operators across markets.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Food" data-search="prynce chow food a proposed prynce-owned food and restaurant brand for meals, menus and direct customer sales.">
+  <div class="project-card-top"><span class="project-mark">PC</span><span class="project-number">09</span></div>
+  <div class="project-card-body"><span class="project-category">Food</span><h3>PRYNCE CHOW</h3><p>A proposed Prynce-owned food and restaurant brand for meals, menus and direct customer sales.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="pryncex commerce the prynce sales engine for products, services, customer relationships and online transactions.">
+  <div class="project-card-top"><span class="project-mark">PX</span><span class="project-number">10</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>PRYNCEX</h3><p>The Prynce sales engine for products, services, customer relationships and online transactions.</p></div>
+  <div class="project-card-foot"><span class="project-status">Core brand</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="prynce marketplace commerce a multi-vendor shopping platform where independent sellers can operate storefronts and reach customers.">
+  <div class="project-card-top"><span class="project-mark">PM</span><span class="project-number">11</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>PRYNCE MARKETPLACE</h3><p>A multi-vendor shopping platform where independent sellers can operate storefronts and reach customers.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/tree/main/active" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for PRYNCE MARKETPLACE">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="trust buy central commerce a proposed trusted-shopping destination connecting buyers and sellers with transparent purchase journeys.">
+  <div class="project-card-top"><span class="project-mark">TB</span><span class="project-number">12</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>TRUST BUY CENTRAL</h3><p>A proposed trusted-shopping destination connecting buyers and sellers with transparent purchase journeys.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="prynce e-shop commerce a direct online retail storefront for presenting and selling products to customers.">
+  <div class="project-card-top"><span class="project-mark">ES</span><span class="project-number">13</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>PRYNCE E-SHOP</h3><p>A direct online retail storefront for presenting and selling products to customers.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="step in jewelries commerce a specialist jewellery storefront for displaying accessories, collections and products for sale.">
+  <div class="project-card-top"><span class="project-mark">SJ</span><span class="project-number">14</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>STEP IN JEWELRIES</h3><p>A specialist jewellery storefront for displaying accessories, collections and products for sale.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Education" data-search="active homework education a student learning and homework platform aligned with ghanaian education needs, including bece, wassce and tvet support.">
+  <div class="project-card-top"><span class="project-mark">AH</span><span class="project-number">15</span></div>
+  <div class="project-card-body"><span class="project-category">Education</span><h3>ACTIVE HOMEWORK</h3><p>A student learning and homework platform aligned with Ghanaian education needs, including BECE, WASSCE and TVET support.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/tree/main/homework-inference" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for ACTIVE HOMEWORK">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Education" data-search="christ bethel international school management system education school administration for student records, teachers, attendance, examinations, fees and communication.">
+  <div class="project-card-top"><span class="project-mark">CB</span><span class="project-number">16</span></div>
+  <div class="project-card-body"><span class="project-category">Education</span><h3>CHRIST BETHEL INTERNATIONAL SCHOOL MANAGEMENT SYSTEM</h3><p>School administration for student records, teachers, attendance, examinations, fees and communication.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Education" data-search="gcla learning app education a digital learning experience for educational resources, lessons and student support.">
+  <div class="project-card-top"><span class="project-mark">GL</span><span class="project-number">17</span></div>
+  <div class="project-card-body"><span class="project-category">Education</span><h3>GCLA LEARNING APP</h3><p>A digital learning experience for educational resources, lessons and student support.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Education" data-search="prynce academy / prynce kids education a learning environment for children and young learners, with lessons, activities and development resources.">
+  <div class="project-card-top"><span class="project-mark">AK</span><span class="project-number">18</span></div>
+  <div class="project-card-body"><span class="project-category">Education</span><h3>PRYNCE ACADEMY / PRYNCE KIDS</h3><p>A learning environment for children and young learners, with lessons, activities and development resources.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Technology" data-search="shocker ai technology an ai initiative for intelligent digital assistance, automation and ai-powered services.">
+  <div class="project-card-top"><span class="project-mark">AI</span><span class="project-number">19</span></div>
+  <div class="project-card-body"><span class="project-category">Technology</span><h3>SHOCKER AI</h3><p>An AI initiative for intelligent digital assistance, automation and AI-powered services.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Technology" data-search="prynce technology technology the software and infrastructure division for websites, apps, databases, integrations and digital systems.">
+  <div class="project-card-top"><span class="project-mark">PT</span><span class="project-number">20</span></div>
+  <div class="project-card-body"><span class="project-category">Technology</span><h3>PRYNCE TECHNOLOGY</h3><p>The software and infrastructure division for websites, apps, databases, integrations and digital systems.</p></div>
+  <div class="project-card-foot"><span class="project-status">Division</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Technology" data-search="prynce intelligence technology research, data analysis, market intelligence and technology insights to support informed decisions.">
+  <div class="project-card-top"><span class="project-mark">PI</span><span class="project-number">21</span></div>
+  <div class="project-card-body"><span class="project-category">Technology</span><h3>PRYNCE INTELLIGENCE</h3><p>Research, data analysis, market intelligence and technology insights to support informed decisions.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Technology" data-search="pryncelab technology a digital experimentation and production space for prototypes, product development and emerging technology.">
+  <div class="project-card-top"><span class="project-mark">PL</span><span class="project-number">22</span></div>
+  <div class="project-card-body"><span class="project-category">Technology</span><h3>PRYNCELAB</h3><p>A digital experimentation and production space for prototypes, product development and emerging technology.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Services" data-search="riders connect services a proposed network connecting riders, delivery workers, customers and businesses with transport opportunities.">
+  <div class="project-card-top"><span class="project-mark">RC</span><span class="project-number">23</span></div>
+  <div class="project-card-body"><span class="project-category">Services</span><h3>RIDERS CONNECT</h3><p>A proposed network connecting riders, delivery workers, customers and businesses with transport opportunities.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Services" data-search="sand us delivery services a delivery and logistics concept for connecting customers and businesses with delivery services.">
+  <div class="project-card-top"><span class="project-mark">SD</span><span class="project-number">24</span></div>
+  <div class="project-card-body"><span class="project-category">Services</span><h3>SAND US DELIVERY</h3><p>A delivery and logistics concept for connecting customers and businesses with delivery services.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Services" data-search="prynce security services a security services and technology concept for helping protect people, businesses, property and digital operations.">
+  <div class="project-card-top"><span class="project-mark">PS</span><span class="project-number">25</span></div>
+  <div class="project-card-body"><span class="project-category">Services</span><h3>PRYNCE SECURITY</h3><p>A security services and technology concept for helping protect people, businesses, property and digital operations.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Services" data-search="prynce business services business development, partnerships, commercial relationships and enterprise-growth opportunities.">
+  <div class="project-card-top"><span class="project-mark">PB</span><span class="project-number">26</span></div>
+  <div class="project-card-body"><span class="project-category">Services</span><h3>PRYNCE BUSINESS</h3><p>Business development, partnerships, commercial relationships and enterprise-growth opportunities.</p></div>
+  <div class="project-card-foot"><span class="project-status">Division</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Community" data-search="active media ghana community a ghana-focused media initiative for news, broadcast discovery, culture, entertainment and audience engagement.">
+  <div class="project-card-top"><span class="project-mark">AM</span><span class="project-number">27</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>ACTIVE MEDIA GHANA</h3><p>A Ghana-focused media initiative for news, broadcast discovery, culture, entertainment and audience engagement.</p></div>
+  <div class="project-card-foot"><span class="project-status">Repository available</span><a href="https://github.com/prynceonline/Active-Media-Ghana" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for ACTIVE MEDIA GHANA">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Community" data-search="icgc connect community a church and community connection platform for bible resources, church information, events and member engagement.">
+  <div class="project-card-top"><span class="project-mark">IC</span><span class="project-number">28</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>ICGC CONNECT</h3><p>A church and community connection platform for Bible resources, church information, events and member engagement.</p></div>
+  <div class="project-card-foot"><span class="project-status">Proposal</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Community" data-search="gameplug ai community a gaming and ai concept for gaming discovery, interactive experiences and intelligent gaming features.">
+  <div class="project-card-top"><span class="project-mark">GA</span><span class="project-number">29</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>GAMEPLUG AI</h3><p>A gaming and AI concept for gaming discovery, interactive experiences and intelligent gaming features.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Community" data-search="the prynce diary community a personal publishing space for stories, articles, experiences, announcements and founder updates.">
+  <div class="project-card-top"><span class="project-mark">PD</span><span class="project-number">30</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>THE PRYNCE DIARY</h3><p>A personal publishing space for stories, articles, experiences, announcements and founder updates.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Community" data-search="weija justice portal community a community information concept for justice-related resources, guidance and public support.">
+  <div class="project-card-top"><span class="project-mark">WJ</span><span class="project-number">31</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>WEIJA JUSTICE PORTAL</h3><p>A community information concept for justice-related resources, guidance and public support.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Commerce" data-search="active global marketplace commerce a global multi-vendor commerce concept connecting buyers, sellers, storefronts and international transactions.">
+  <div class="project-card-top"><span class="project-mark">AG</span><span class="project-number">32</span></div>
+  <div class="project-card-body"><span class="project-category">Commerce</span><h3>ACTIVE GLOBAL MARKETPLACE</h3><p>A global multi-vendor commerce concept connecting buyers, sellers, storefronts and international transactions.</p></div>
+  <div class="project-card-foot"><span class="project-status">In development</span><a href="https://github.com/prynceonline/Prynce-central-ecosystem-/tree/main/active" target="_blank" rel="noopener noreferrer" aria-label="Open verified project resource for ACTIVE GLOBAL MARKETPLACE">PROJECT LINK ↗</a></div>
+</article>
+<article class="project-card" data-category="Community" data-search="active venom community an emerging active brand whose full product scope is still to be defined.">
+  <div class="project-card-top"><span class="project-mark">AV</span><span class="project-number">33</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>ACTIVE VENOM</h3><p>An emerging ACTIVE brand whose full product scope is still to be defined.</p></div>
+  <div class="project-card-foot"><span class="project-status">Emerging</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article>
+<article class="project-card" data-category="Community" data-search="prynce news social hub community a social distribution concept for sharing news, videos, announcements and media with the prynce audience.">
+  <div class="project-card-top"><span class="project-mark">NS</span><span class="project-number">34</span></div>
+  <div class="project-card-body"><span class="project-category">Community</span><h3>PRYNCE NEWS SOCIAL HUB</h3><p>A social distribution concept for sharing news, videos, announcements and media with the Prynce audience.</p></div>
+  <div class="project-card-foot"><span class="project-status">Concept</span><span class="project-no-link">PROFILE LISTED</span></div>
+</article></div>
+  <div class="project-empty" id="projectEmpty">No projects match that search. Try another name or category.</div>
+  <p class="project-disclaimer">Directory accuracy: “Published”, “Repository available”, “In development”, “Proposal”, “Concept” and “Emerging” describe the evidence currently available. A directory listing does not imply that every project is already launched or accepting orders. Links are shown only where a known project resource is available; no unverified live service is represented as operational.</p>
+</div></section>
 </main>
 <footer id="about"><div class="wrap"><div class="footer-top"><div><div class="footer-brand">MEDIA <span>ACTIVE</span> GHANA</div><p>A Prynceonline media destination. Ghanaian stories, broadcast discovery and creative culture — responsibly connected.</p></div><div class="footer-links"><a href="#news">Newsroom</a><a href="#watch">Television</a><a href="#listen">Radio</a><a href="#studio">Studio</a><a href="https://github.com/prynceonline/Active-Media-Ghana" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><div class="footer-bottom"><span>© 2026 Prynceonline. All rights reserved.</span><span>Ghana first · Open to the world.</span></div></div></footer>
 <script>
@@ -83,6 +300,32 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classLi
 const searchToggle=document.getElementById('searchToggle'),searchPanel=document.getElementById('searchPanel'),searchInput=document.getElementById('siteSearch');
 searchToggle.addEventListener('click',()=>{const open=searchPanel.classList.toggle('open');if(open)searchInput.focus()});
 searchInput.addEventListener('keydown',e=>{if(e.key==='Enter'){const q=searchInput.value.trim().toLowerCase();const target=[...document.querySelectorAll('main section[id]')].find(s=>s.innerText.toLowerCase().includes(q));if(target)target.scrollIntoView({behavior:'smooth'});else if(q)window.location.href='https://www.google.com/search?q='+encodeURIComponent('site:prynceonline.github.io '+q)}});
+
+const projectSearch=document.getElementById('projectSearch');
+const projectCards=[...document.querySelectorAll('.project-card')];
+const projectFilters=[...document.querySelectorAll('.project-filter')];
+const projectCount=document.getElementById('projectCount');
+const projectEmpty=document.getElementById('projectEmpty');
+let activeProjectFilter='All';
+function filterProjects(){
+ const q=(projectSearch.value||'').trim().toLowerCase();
+ let visible=0;
+ projectCards.forEach(card=>{
+  const okCategory=activeProjectFilter==='All'||card.dataset.category===activeProjectFilter;
+  const okSearch=!q||card.dataset.search.includes(q);
+  card.hidden=!(okCategory&&okSearch);
+  if(!card.hidden)visible++;
+ });
+ projectCount.textContent=visible+' OF '+projectCards.length+' PROJECTS';
+ projectEmpty.style.display=visible?'none':'block';
+}
+projectFilters.forEach(btn=>btn.addEventListener('click',()=>{
+ activeProjectFilter=btn.dataset.filter;
+ projectFilters.forEach(item=>item.setAttribute('aria-pressed',String(item===btn)));
+ filterProjects();
+}));
+projectSearch.addEventListener('input',filterProjects);
+
 </script>
 </body>
 </html>
